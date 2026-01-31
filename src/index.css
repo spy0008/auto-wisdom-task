@@ -1,68 +1,79 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+@import "tailwindcss";
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@font-face {
+  font-family: autoWisdom;
+  src: url(/font.woff2);
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+* {
+  font-family: autoWisdom;
 }
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+html {
+  scroll-behavior: smooth;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+.input {
+  @apply w-full bg-black border border-[#1a3f37] px-4 py-3 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-[#51c5b1];
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+.glow-1 {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  border-radius: 999px;
+  background: #06946f;
+  filter: blur(120px);
+  opacity: 0.25;
+  top: -200px;
+  right: 32%;
 }
+
+.glow-2 {
+  position: fixed;
+  width: 200px;
+  height: 200px;
+  border-radius: 999px;
+  background: #06946f;
+  filter: blur(100px);
+  opacity: 0.3;
+  top: 200px;
+  left: -80px;
+}
+
+.glow-3 {
+  position: fixed;
+  width: 260px;
+  height: 260px;
+  border-radius: 999px;
+  background: #06946f;
+  filter: blur(100px);
+  opacity: 0.25;
+  top: 300px;
+  right: -120px;
+}
+
+.glow-4 {
+  position: absolute;
+  width: 560px;
+  height: 460px;
+  border-radius: 999px;
+  background: #069492;
+  filter: blur(200px);
+  opacity: 0.25;
+  bottom: -150px;
+  left:420px;
+}
+
+.glass-card {
+  box-shadow:
+    inset 2px 2px 6px rgba(255,255,255,0.04),
+    inset -2px -2px 6px rgba(0,0,0,0.7);
+}
+
